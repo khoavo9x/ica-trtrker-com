@@ -7,6 +7,8 @@ window.addEventListener('DOMContentLoaded', function(event) {
     tt_language_landing_locale_selection_event_handlers();
     tt_language_landing_handle_continents_nav();
 
+    console.log('DEBUG: tt-landing.js loaded');
+
 });
 
 /**
@@ -240,6 +242,9 @@ function tt_language_landing_locale_selection_event_handlers() {
 
             // Determine the source of the click
             const isFromMainList = link.closest('#lang_landing_main_list') !== null;
+
+            console.log('DEBUG link: ', link);
+            console.log('DEBUG isFromMainList: ', isFromMainList);
 
             // Pass the event and context to the modal handler
             tt_language_landing_handle_modal(event, isFromMainList);

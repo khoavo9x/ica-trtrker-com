@@ -264,7 +264,7 @@ class Footer_Address_Widget extends WP_Widget {
             ?>
         </div>
 
-        <div class="vc_col-sm-3">
+        <div class="vc_col-sm-3" data-debug="<?php echo $page_id; ?>">
             <p class="footer-h3"><?php echo $title; ?></p>
             <a class="footer-email" href="<?php echo $wpml_permalink; ?>"><?php echo _e( 'Contact Us', 'tradetracker' ); ?></a>
             <br/>
